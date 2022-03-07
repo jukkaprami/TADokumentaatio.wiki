@@ -21,3 +21,16 @@ Koneeseen asennettiin seuraavat Office-ohjelmat
 
 1 asennettavat osat valintana "suorita kaikki paikallisena"
 2 valintojen jälkeen klikataan asenna `painiketta`
+
+### GitHub Desktop
+GitHub Desktopin käyttö
+
+![GitHub Desktopin käyttöliittymä](https://github.com/jukkaprami/TADokumentaatio/blob/main/Docs/Pictures/GithubDesktop.png)
+
+1.Luettelo muuttuneista tiedostoista
+2.versionhallinta painike
+3.Avaa repository sivu nettiselaimella.
+4.Näytä tiedostot windowsin resurssienhallinnassa.
+5.Lähetä tiedostot githubiin repositorioon.
+6.Näyttää milloin etärepositorio viimeksi päivitetty.
+7.valikko rivi.
