@@ -12,9 +12,12 @@ Draw-io | 16.51 | `c:\program files\draw.io` |
 sharex | 13.7 | `c:\program files\sharex` |
 Wireshark | 3.6.2 | `c:\program files\wireshark` |
 Github Desktop | 2.9.11 | `C:\Users\Jukka\AppData\Local\GitHubDesktop` |
-Microsoft Office 2016 | | `C:\Program Files\Microsoft Office\Office16` |
+Microsoft Office 2016 | 16.0 | `C:\Program Files\Microsoft Office\Office16` |
 
 ### Microsoft Office asetukset
 Koneeseen asennettiin seuraavat Office-ohjelmat
 
 ![officen asennus valinnat](https://github.com/jukkaprami/TADokumentaatio/blob/main/Docs/Pictures/mukautettuofficeasennus.png)
+
+1 asennettavat osat valintana "suorita kaikki paikallisena"
+2 valintojen jälkeen klikataan asenna painiketta
