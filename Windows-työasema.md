@@ -20,4 +20,4 @@ Koneeseen asennettiin seuraavat Office-ohjelmat
 ![officen asennus valinnat](https://github.com/jukkaprami/TADokumentaatio/blob/main/Docs/Pictures/mukautettuofficeasennus.png)
 
 1 asennettavat osat valintana "suorita kaikki paikallisena"
-2 valintojen jälkeen klikataan asenna painiketta
+2 valintojen jälkeen klikataan asenna `painiketta`
