@@ -11,4 +11,4 @@ Google Chrome | 99.04.9844 | `c:\program files\google\chrome\application` |
 Draw-io | 16.51 | `c:\program files\draw.io` |
 sharex | 13.7 | `c:\program files\sharex` |
 Wireshark | 3.6.2 | `c:\program files\wireshark` |
-Github Desktop | 2.9.11 | `C:\Users\Jukka\AppData\Local\GitHubDesktop\GitHubDesktop.exe` |
+Github Desktop | 2.9.11 | `C:\Users\Jukka\AppData\Local\GitHubDesktop\` |
